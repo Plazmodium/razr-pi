@@ -38,18 +38,18 @@ Status: draft — not an approved contract or dispatch authorization.
 
 ## Parallel-work constraints
 
-<Shared interfaces, schema/migration ownership, conflicting files, required baseline and integration order. Separate Pi/worktrees do not make incompatible changes safe.>
+<Shared interfaces, schema/migration ownership, conflicting files, required baseline and integration order. Separate worktrees do not make incompatible changes safe.>
 
 ## Readiness review
 
 - [ ] Thin complete behavior; no deferred “connect the layers” issue.
 - [ ] Fits a bounded fresh-context assignment.
 - [ ] Requirements and proof align; prerequisites are explicit.
-- [ ] Human has agreed the breakdown; exact spec approval remains a separate existing gate.
+- [ ] Human has agreed the breakdown and approved the exact scope before implementation.
 
 ## Completion evidence — fill only after execution
 
-<Tested candidate identity, actual commands/results/report references, actual critic session references where applicable, residual risks, and affected checks rerun after integration. No invented PASS values.>
+<Tested candidate identity, actual commands/results/report references, independent reviewer references where applicable, residual risks, and affected checks rerun after integration. No invented PASS values.>
 
 ---
-This is an optional drafting aid, not a fifth canonical Razr work-item artifact or a new executable schema. Fold approved scope/proof into the existing spec and executable, and record actual results in existing evidence/state through supported CLI operations. Issue publication needs explicit authority and real dependency identifiers.
+This is an optional drafting aid for the [portable methodology](../docs/methodology.md), not a required file or schema. Keep approved scope and actual results where the project normally records them. See [vertical-slice planning](../docs/vertical-slices.md) for proof, ownership and source credit. Issue publication needs explicit authority and real dependency identifiers.

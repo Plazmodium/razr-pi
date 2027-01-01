@@ -1,14 +1,9 @@
-# Razr–Pi learning workspace
+# Razr development
 
-This is a beginner-friendly porting workshop, not a production-ready adapter.
-Read README.md and WORKSHOP.md; load `.pi/skills/razr-pi-learning/SKILL.md` for learning or port design.
-
-Explain the relevant Pi concept briefly before using it. Work in small observable labs; distinguish instructions, actual execution, and verified results. Ask only material product decisions; look up environmental facts yourself. Persist decisions and open questions, not transcripts.
-
-Plan features as thin vertical slices with observable end-to-end proof, not frontend/backend/database delivery tracks. Read `docs/05-vertical-slices.md` when decomposing work. Make the first verified task a tracer bullet; parallelize only slices with satisfied blockers and compatible shared interfaces. These are planning/review rules, not claims of new CLI enforcement.
-
-Keep changes here unless the human explicitly widens scope. Do not change `../razr/`, global agent configuration, credentials, MCP, or install packages implicitly. Do not claim this folder is a Git repository without checking.
-
-Preserve exact human spec approval, deterministic generation-fenced transitions, first verified task checkpoint, source-digest identity, fresh independent Technical and Contract critics, and human final PR review. A model switch or a fork carrying builder history is not fresh independent critique. CLI attestations are not proof checks ran.
-
-Do not run an installer intended for another harness to configure Pi. Do not invent native subagents, cron, approval sandboxes, or MCP parity. No automatic merge or deploy. Stop for credential, spending, destructive, production, and material scope decisions.
+- Read [README.md](README.md), [the methodology](docs/methodology.md), and the [Amp integration guide](integrations/amp/README.md) for the active path. Use ordinary Amp tools and delegation; Razr does not need to build itself through a Razr lifecycle.
+- Follow the role and decision boundaries in the methodology. Preserve the human-approved scope and keep reviewer inputs independent of builder reasoning and other review reports. Human owns merge.
+- Keep implementation changes scoped to the approved work. Preserve unrelated tracked and untracked work. Do not change sibling repositories, global configuration, credentials or installed plugins, or install packages implicitly.
+- The distributable plugin is `integrations/amp/razr.js`, not an auto-active `.amp/plugins/` file. Keep it byte-identical to the tested 0.2.0 reference for this cleanup; document future compatibility changes explicitly. Verify with `node --test integrations/amp/razr.test.mjs tests/project.test.mjs` (Node 22.23.2 tested).
+- Read [vertical-slice planning](docs/vertical-slices.md) when decomposing work. Start with a real tracer bullet and parallelize only slices with satisfied blockers and compatible shared interfaces. The [template](templates/vertical-slice.md) is optional, not a required artifact schema.
+- The portable tree contains no Pi resources, Python core or lifecycle state engine. Do not reintroduce historical workflows, discoverable skills or runtime/approval records as part of ordinary development.
+- Distinguish requested instructions, commands actually run and verified observations. Persist useful decisions and open questions, not transcripts or invented approvals. Ask when intent, risk, cost or delivery authority changes; use focused checks for routine fixes. No automatic merge, deployment or publication.
